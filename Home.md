@@ -23,6 +23,23 @@ params: [login, password, file]
 
 answer: [id, file]
 
+### Получение списка презентаций
+
+POST /list
+
+params: [login, password]
+
+answer: [array[id, name]]
+
+### Скачивание презентации
+
+POST /download/{id}
+
+params: [login, password]
+
+answer: file_content
+answer-headers: Content-Disposition
+
 ## Ошибки
 
 answer: [err, num]
@@ -37,3 +54,5 @@ answer: [err, num]
 *         5 => 'User not found with this password',
 *         6 => 'Bad password',
 *         7 => 'Bad file', 
+*         8 => 'Presentation not belongs this user',
+*         9 => 'Presentation not found',
