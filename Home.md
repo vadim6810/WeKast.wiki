@@ -50,6 +50,18 @@ params: [login, password]
 ответ: file_content
 answer-headers: Content-Disposition
 
+### Восстановление пароля
+
+POST /reset
+
+params: [email]
+
+answer: text
+
+При выключенной отладке, ответ может содержать ошибку: не найден email либо email не подтвержден. 
+При выключенной отладке, ответ всегда "OK". 
+Это сделано, что бы нельзя перебором определить какие почтовые ящики зарегистрированы в системе.
+
 ## Ошибки
 
 error: "error text"
@@ -72,3 +84,4 @@ error: "error text"
 *         9 => 'Presentation not found',
 *         10 => 'Unknown error',
 *         11 => 'Internal storage error',
+*         12 => 'User not found with this email',
