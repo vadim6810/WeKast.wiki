@@ -39,6 +39,14 @@ params: [login, password]
 
 answer: [array[id, name]]
 
+### Удаление презентации
+
+POST /delete/{id}
+
+params: [login, password]
+
+answer: [id]
+
 ### Скачивание презентации
 
 POST /download/{id}
