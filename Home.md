@@ -55,6 +55,14 @@ params: [login, code]
 
 answer: [true]
 
+### Запрос повторной SMS
+
+POST /request
+
+params: [login]
+
+answer: ["OK"]
+
 ### Скачивание презентации
 
 POST /download/{id}
