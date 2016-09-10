@@ -47,6 +47,14 @@ params: [login, password]
 
 answer: [id]
 
+### Подтверждение телефона
+
+POST /code
+
+params: [login, code]
+
+answer: [true]
+
 ### Скачивание презентации
 
 POST /download/{id}
@@ -93,3 +101,7 @@ error: "error text"
 *         10 => 'Unknown error',
 *         11 => 'Internal storage error',
 *         12 => 'User not found with this email',
+*         13 => 'Phone number not confirmed',
+*         14 => 'Phone number not found',
+*         15 => 'Bad code',
+*         16 => 'Phone already confirmed',
