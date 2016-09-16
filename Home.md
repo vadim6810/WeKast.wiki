@@ -23,13 +23,23 @@ params: [login, email]
 
 answer: [login, email, password]
 
+login - 7-15 чисел
+email - электронная почта
+
+В дебаг режиме ноль (0) в начале логина отключает проверку на формат и отсылку писем и смс
+
 ### Загрузка презентаций на сервер
 
 POST /upload
 
 params: [login, password, file] 
 
-answer: [id, file]
+answer: [id, file, hash, replace]
+
+id - номер презентации
+file - имя презентации
+hash - хеш презентации
+replace - была ли заменена предыдущая презентация с таким же именем
 
 ### Получение списка презентаций
 
@@ -37,7 +47,7 @@ POST /list/{page}
 
 params: [login, password]
 
-answer: [array[id, name]]
+answer: [array[id, name, hash]]
 
 Список презентаций, разделенный по страницам. Страницы начинаются от нуля. Можно опустить
 
