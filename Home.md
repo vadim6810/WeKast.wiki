@@ -86,6 +86,18 @@ params: [login, password]
 ответ: file_content
 answer-headers: Content-Disposition
 
+### Скачивание превью
+
+POST /preview/{id}
+
+params: [login, password]
+
+**Важно:** статус и ответ аналогичен скачиванию саомго файла
+
+ответ: file_content
+answer-headers: Content-Disposition
+
+
 ### Восстановление пароля
 
 POST /reset
