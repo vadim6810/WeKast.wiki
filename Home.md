@@ -59,6 +59,16 @@ params: [login, password]
 
 answer: [id]
 
+### Редактирование презентации
+
+POST /edit/{id}
+
+params: [login, password, slide_order]
+
+answer: [true]
+
+slide_order - порядок слайдов в соответствии с форматом ezs файла. (2;4;3;1;5)
+
 ### Подтверждение телефона
 
 POST /code
