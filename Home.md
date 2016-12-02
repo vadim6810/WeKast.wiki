@@ -59,15 +59,31 @@ params: [login, password]
 
 answer: [id]
 
-### Редактирование презентации
 
-POST /edit/{id}
+### Удаление презентации
 
-params: [login, password, slide_order]
+POST /delete/{id}
+
+params: [login, password]
+
+answer: [id]
+
+### Запрос настроек wifi
+
+POST /settings
+
+params: [login, password]
+
+answer: [sid, pass]
+
+### Сохранение настроек wifi
+
+POST /settings/set
+
+params: [login, password, sid, pass]
 
 answer: [true]
 
-slide_order - порядок слайдов в соответствии с форматом ezs файла. (2;4;3;1;5)
 
 ### Подтверждение телефона
 
